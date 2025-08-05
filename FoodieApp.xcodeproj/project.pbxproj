@@ -6,6 +6,16 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		3F5C97B52E4058D100238BD2 /* FirebaseAnalytics in Frameworks */ = {isa = PBXBuildFile; productRef = 3F5C97B42E4058D100238BD2 /* FirebaseAnalytics */; };
+		3F5C97B72E4058D100238BD2 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 3F5C97B62E4058D100238BD2 /* FirebaseAuth */; };
+		3F5C97B92E4058D100238BD2 /* FirebaseDatabase in Frameworks */ = {isa = PBXBuildFile; productRef = 3F5C97B82E4058D100238BD2 /* FirebaseDatabase */; };
+		3F5C97BB2E4058D100238BD2 /* FirebaseMessaging in Frameworks */ = {isa = PBXBuildFile; productRef = 3F5C97BA2E4058D100238BD2 /* FirebaseMessaging */; };
+		3F5C97BE2E40598800238BD2 /* Alamofire in Frameworks */ = {isa = PBXBuildFile; productRef = 3F5C97BD2E40598800238BD2 /* Alamofire */; };
+		3F8D1DDB2E41C59700991747 /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = 3F8D1DDA2E41C59700991747 /* FirebaseCore */; };
+		3F8D1DDD2E41C59700991747 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = 3F8D1DDC2E41C59700991747 /* FirebaseFirestore */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		3F5C97A32E40546E00238BD2 /* FoodieApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FoodieApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -23,6 +33,13 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				3F5C97BE2E40598800238BD2 /* Alamofire in Frameworks */,
+				3F5C97BB2E4058D100238BD2 /* FirebaseMessaging in Frameworks */,
+				3F5C97B92E4058D100238BD2 /* FirebaseDatabase in Frameworks */,
+				3F5C97B52E4058D100238BD2 /* FirebaseAnalytics in Frameworks */,
+				3F8D1DDB2E41C59700991747 /* FirebaseCore in Frameworks */,
+				3F5C97B72E4058D100238BD2 /* FirebaseAuth in Frameworks */,
+				3F8D1DDD2E41C59700991747 /* FirebaseFirestore in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -65,6 +82,13 @@
 			);
 			name = FoodieApp;
 			packageProductDependencies = (
+				3F5C97B42E4058D100238BD2 /* FirebaseAnalytics */,
+				3F5C97B62E4058D100238BD2 /* FirebaseAuth */,
+				3F5C97B82E4058D100238BD2 /* FirebaseDatabase */,
+				3F5C97BA2E4058D100238BD2 /* FirebaseMessaging */,
+				3F5C97BD2E40598800238BD2 /* Alamofire */,
+				3F8D1DDA2E41C59700991747 /* FirebaseCore */,
+				3F8D1DDC2E41C59700991747 /* FirebaseFirestore */,
 			);
 			productName = FoodieApp;
 			productReference = 3F5C97A32E40546E00238BD2 /* FoodieApp.app */;
@@ -94,6 +118,10 @@
 			);
 			mainGroup = 3F5C979A2E40546E00238BD2;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				3F5C97B32E4058D100238BD2 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+				3F5C97BC2E40598800238BD2 /* XCRemoteSwiftPackageReference "Alamofire" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 3F5C97A42E40546E00238BD2 /* Products */;
 			projectDirPath = "";
@@ -324,6 +352,63 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		3F5C97B32E4058D100238BD2 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.0.0;
+			};
+		};
+		3F5C97BC2E40598800238BD2 /* XCRemoteSwiftPackageReference "Alamofire" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Alamofire/Alamofire";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.10.2;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		3F5C97B42E4058D100238BD2 /* FirebaseAnalytics */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 3F5C97B32E4058D100238BD2 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalytics;
+		};
+		3F5C97B62E4058D100238BD2 /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 3F5C97B32E4058D100238BD2 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		3F5C97B82E4058D100238BD2 /* FirebaseDatabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 3F5C97B32E4058D100238BD2 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseDatabase;
+		};
+		3F5C97BA2E4058D100238BD2 /* FirebaseMessaging */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 3F5C97B32E4058D100238BD2 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseMessaging;
+		};
+		3F5C97BD2E40598800238BD2 /* Alamofire */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 3F5C97BC2E40598800238BD2 /* XCRemoteSwiftPackageReference "Alamofire" */;
+			productName = Alamofire;
+		};
+		3F8D1DDA2E41C59700991747 /* FirebaseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 3F5C97B32E4058D100238BD2 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCore;
+		};
+		3F8D1DDC2E41C59700991747 /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 3F5C97B32E4058D100238BD2 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 3F5C979B2E40546E00238BD2 /* Project object */;
 }
